@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="./Registration_Form.css">
+</head>
+<body>
+    <div class="box">
+        <div class="container">
+            <form>
+                <div class="header">
+                    <h1>Registration</h1>
+                </div>
+
+                <div class="form-row">
+                    <input type="text" placeholder="Full Name" autocomplete="off" required/>
+                    <input type="text" placeholder="User Name" autocomplete="off" required/>
+                </div>
+
+                <div class="form-row">
+                    <input type="email" placeholder="Email" autocomplete="off" required/>
+                    <input type="text" placeholder="Phone Number" autocomplete="off" maxlength="10" minlength="10"/>
+                </div>
+
+                <div class="form-row">
+                    <input type="password" placeholder="Password" autocomplete="off" required/>
+                    <input type="password" placeholder="Confirm Password" autocomplete="off" required/>
+                </div>
+
+                <div class="checkbox-row">
+                    <input type="checkbox" autocomplete="off" required/>
+                    <label>Send me E-mails about the News.</label>
+                </div>
+
+                <div class="btn">
+                    <button type="submit">Register</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

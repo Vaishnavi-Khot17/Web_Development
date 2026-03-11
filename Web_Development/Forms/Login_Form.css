@@ -1,0 +1,95 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.box{
+      width: 100%;
+      height: 100vh;
+      margin: auto;
+      padding: 20px;
+      background-image:linear-gradient(#24C6DC,#514A9D);
+}
+.container{
+    width: 30%;
+    height: 70%;
+    /*border: 1px solid #000;*/
+    margin:  60px auto;
+    padding:15px;
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0px 0px  19px black;
+}
+table{
+    width: 100%;
+}
+
+.h h1{
+       margin-top: 40px;
+       text-align: center;
+       font-size: 40px;
+}
+
+input {
+  width: 100%;
+  height: 35px;
+  padding: 8px;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+.link a{
+    text-decoration: none;
+}
+.btn{
+    text-align: center;
+    outline: none;
+   
+}
+.btn button{
+      width: 89%;
+      height: 40px;
+      padding: 5px;
+      text-align: center;
+      font-size: 25px;
+      background-image:linear-gradient(#77e4f3,#6962be);
+       border-radius: 10px;
+       border-style: none;
+    }
+ button:active {
+  opacity: 0.6;        
+  transform: scale(0.95);  
+}
+.sign h4 {
+  
+    text-align: center;
+}
+.sign a{
+    text-decoration: none;
+}
+@media (max-width: 768px) {
+
+    .container {
+        width: 90%;
+        height: auto;
+        margin: 70px auto;
+        
+    }
+
+    .h h1 {
+        font-size: 28px;
+        margin-top: 20px;
+    }
+
+    input[type="text"],
+    input[type="password"] {
+        height: 40px;
+        font-size: 16px;
+    }
+
+    .btn button {
+        font-size: 20px;
+        width: 100%;
+    }
+}
